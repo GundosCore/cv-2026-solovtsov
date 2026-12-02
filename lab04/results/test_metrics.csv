@@ -1,0 +1,13 @@
+class,precision,recall,f1,support,model
+Birman,0.8387,0.8966,0.8667,29.0,baseline
+Ragdoll,0.8889,0.8276,0.8571,29.0,baseline
+great_pyrenees,1.0,1.0,1.0,29.0,baseline
+wheaten_terrier,1.0,1.0,1.0,31.0,baseline
+macro,0.9319,0.931,0.931,118.0,baseline
+accuracy,0.9322,0.9322,0.9322,118.0,baseline
+Birman,0.8846,0.7931,0.8364,29.0,gradual_aug
+Ragdoll,0.8125,0.8966,0.8525,29.0,gradual_aug
+great_pyrenees,1.0,1.0,1.0,29.0,gradual_aug
+wheaten_terrier,1.0,1.0,1.0,31.0,gradual_aug
+macro,0.9243,0.9224,0.9222,118.0,gradual_aug
+accuracy,0.9237,0.9237,0.9237,118.0,gradual_aug

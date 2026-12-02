@@ -1,0 +1,17 @@
+{
+ "variant": 19,
+ "arch": "resnet18",
+ "mode": "head",
+ "lr": 0.001,
+ "epochs": 10,
+ "aug": false,
+ "device": "cpu",
+ "best_epoch": 10,
+ "val_loss": 0.2353,
+ "val_acc": 0.9386,
+ "train_acc_last": 0.9513,
+ "train_sec": 331.7,
+ "sec_per_epoch": 33.2,
+ "params_total": 11178564,
+ "params_trainable": 2052
+}
